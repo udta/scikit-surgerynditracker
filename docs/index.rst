@@ -11,6 +11,7 @@ scikit-surgerynditracker documentation
   :maxdepth: 2
 
   readme
+  simulator
 
 .. toctree::
   :caption: Module Reference

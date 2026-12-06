@@ -57,6 +57,6 @@ setup(
         'pyserial'
     ],
     extras_require={
-        'simulator': ['ndicapi-sim>=0.1.0'],
+        'simulator': ['ndicapi-sim>=0.1.1'],
     },
 )
