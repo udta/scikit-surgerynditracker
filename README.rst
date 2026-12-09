@@ -68,6 +68,8 @@ though can be returned as a quaternion by changing the configuration.
 
 See demo.py for a full example
 
+For development without hardware, see the `simulator guide`_.
+
 Developing
 ----------
 
@@ -126,4 +128,5 @@ Supported by `Wellcome`_ and `EPSRC`_.
 .. _`EPSRC`: https://www.epsrc.ac.uk/
 .. _`contributing guidelines`: https://github.com/SciKit-Surgery/scikit-surgerynditracker/blob/master/CONTRIBUTING.rst
 .. _`license file`: https://github.com/SciKit-Surgery/scikit-surgerynditracker/blob/master/LICENSE
+.. _`simulator guide`: https://github.com/SciKit-Surgery/scikit-surgerynditracker/blob/master/docs/simulator.rst
 
